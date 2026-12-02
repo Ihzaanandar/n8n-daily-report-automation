@@ -134,7 +134,8 @@ Want to extend this workflow for your own use case?
 
 ```text
 .
-├── assets/                                      # Screenshots & visual documentation
+├── assets/
+│   └── workflow-overview.png                    # n8n workflow canvas preview
 ├── workflow/
 │   └── otomasi-penerimaan-laporan-harian.json   # Sanitized n8n workflow template
 ├── .gitignore
@@ -145,7 +146,13 @@ Want to extend this workflow for your own use case?
 
 ## Visual Preview
 
-> *Add screenshots of your n8n canvas, Google Sheets log, and Telegram/Gmail alerts inside the `assets/` folder and embed them here (remember to blur personal emails and IDs).*
+<p align="center">
+  <img src="assets/workflow-overview.png" alt="n8n Daily Report Automation Workflow" width="100%" />
+</p>
+
+<p align="center">
+  <em>End-to-end n8n workflow: Google Drive Trigger → Google Sheets Logging → Telegram Alert → Gmail Confirmation</em>
+</p>
 
 ---
 
