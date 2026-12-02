@@ -1,0 +1,13 @@
+# File asli yang masih berisi ID folder/spreadsheet, Chat ID, dan email pribadi
+Otomasi Penerimaan Laporan Harian.json
+
+# Environment & secrets
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
